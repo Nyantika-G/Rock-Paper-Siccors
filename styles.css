@@ -1,0 +1,37 @@
+body{
+    background-color: rgb(22, 21, 21);
+}
+
+.container{
+    background-color: rgb(135, 138, 138);
+    width: 500px;
+    height: 600px;
+    padding: 20px;
+    margin-left: 250px;
+    border-radius: 50px;
+    border: 3px snow;
+    box-shadow: 0 0 20px rgb(90, 224, 241), 0 0 40px rgb(110, 195, 252);
+}
+
+button{
+    display: block;
+    width: 150px;
+    height: 150px;
+    margin-left: 170px;
+    border-radius: 50px;
+}
+
+button:hover{
+    background-color: rgb(65, 63, 61);
+    transition: 1.0s;
+}
+
+h1{
+    margin-left: 50px;
+}
+
+.results{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
